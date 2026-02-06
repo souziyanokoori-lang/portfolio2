@@ -1,0 +1,121 @@
+@charset "utf-8";
+
+body {
+    overflow-x: hidden;
+    letter-spacing: 0.06em;
+    -webkit-text-size-adjust: 100%;
+}
+
+p {
+    color: #111111;
+}
+
+header {
+    background-color: rgb(255, 255, 255, 0);
+}
+
+header p {
+    font-size: 120%;
+}
+
+.box{
+    padding-bottom: 60px;
+}
+
+.headerp {
+
+    font-size: 20px;
+}
+
+.imgbox {
+    display: flex;
+    align-items: center;
+}
+
+header img {
+    height: 40px;
+    width: 40px;
+    margin-right: 25px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+
+
+}
+
+.name {
+    height: 30px;
+    width: 70px;
+}
+
+a {
+    text-decoration: none;
+    color: #111111;
+}
+
+a:hover {
+    color: #db3c0b;
+}
+
+.headp {
+    display: flex;
+    justify-content: left;
+    gap: 30px;
+    font-size: 16px;
+}
+
+.bodyy {
+    background-color: #ebebeb;
+    font-family: Jost, sans-serif;
+            flex-direction: column;
+        margin: 0 30px;
+}
+
+.idea img {
+    width: 100%;
+    height: auto;
+}
+
+.idea p{
+    padding-bottom:60px;
+    padding-top: 40px;
+}
+
+footer{
+    margin: 40px;
+}
+
+section h1{
+    font-size: 27px;
+    padding-bottom:  50px;
+    letter-spacing: 3px;
+    color: #db3c0b;
+}
+
+section h3{
+font-size: 14px;
+padding-bottom: 19px;
+font-weight: normal;
+letter-spacing: 2px;
+}
+
+.mainmozi{
+    font-size: 20px;
+    padding-bottom:  50px;
+    letter-spacing: 3px;
+    color: #db3c0b;
+}
+
+
+@media screen and (min-width: 599px) {
+    .box {
+        display: flex;
+    }
+
+    .headp {
+        align-items: center;
+        margin: 0 0 0 auto;
+        padding-right: 20px;
+    }
+    
+
+}
